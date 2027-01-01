@@ -1,17 +1,17 @@
 :root {
-  --royal-blue: #16327a;
-  --royal-blue-dark: #0e2154;
-  --royal-blue-soft: #eef3ff;
-  --gold: #d97706;
-  --gold-deep: #b45309;
-  --gold-soft: #fff6e0;
-  --orange: #ea580c;
+  --royal-blue: #1663c7;
+  --royal-blue-dark: #1c4796;
+  --royal-blue-soft: #eef4fc;
+  --gold: #f9b218;
+  --gold-deep: #c97d06;
+  --gold-soft: #fff8e6;
+  --orange: #f48a1f;
   --bg: #f6f8fc;
   --surface: #ffffff;
   --text: #14203b;
   --muted: #5b6785;
-  --border: rgba(22, 50, 122, 0.14);
-  --shadow: 0 12px 30px rgba(14, 33, 84, 0.08);
+  --border: rgba(22, 99, 199, 0.16);
+  --shadow: 0 12px 30px rgba(28, 71, 150, 0.08);
   --radius: 16px;
 }
 
@@ -29,8 +29,8 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Thai", sans-serif;
   background:
-    radial-gradient(circle at top right, rgba(245, 158, 11, 0.12), transparent 36%),
-    radial-gradient(circle at top left, rgba(22, 50, 122, 0.1), transparent 40%),
+    radial-gradient(circle at top right, rgba(249, 178, 24, 0.14), transparent 36%),
+    radial-gradient(circle at top left, rgba(22, 99, 199, 0.12), transparent 40%),
     var(--bg);
   color: var(--text);
   line-height: 1.55;
@@ -59,7 +59,7 @@ img {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
 }
@@ -97,7 +97,7 @@ img {
 .brand-name {
   font-size: 1.25rem;
   font-weight: 800;
-  color: var(--royal-blue);
+  color: var(--royal-blue-dark);
 }
 
 .brand-sub {
@@ -142,12 +142,12 @@ img {
 
 .btn-primary:hover {
   background: linear-gradient(135deg, var(--orange), var(--gold));
-  color: #fff;
+  color: var(--text);
 }
 
 .btn-outline {
   background: #fff;
-  color: var(--royal-blue);
+  color: var(--royal-blue-dark);
   border-color: var(--border);
 }
 
@@ -160,7 +160,7 @@ img {
   margin-top: 24px;
   padding: 28px;
   border-radius: 24px;
-  background: linear-gradient(135deg, #ffffff 0%, #f1f5ff 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #f1f6ff 100%);
   border: 1px solid var(--border);
   box-shadow: var(--shadow);
 }
@@ -169,7 +169,7 @@ img {
   display: inline-block;
   background: var(--gold-soft);
   color: var(--gold-deep);
-  border: 1px solid rgba(217, 119, 6, 0.35);
+  border: 1px solid rgba(249, 178, 24, 0.45);
   border-radius: 999px;
   padding: 4px 12px;
   font-size: 0.82rem;
@@ -225,7 +225,7 @@ img {
   border-radius: 999px;
   border: 1px solid var(--border);
   background: #fff;
-  color: var(--royal-blue);
+  color: var(--royal-blue-dark);
   font-weight: 700;
   font-size: 0.9rem;
   cursor: pointer;
@@ -295,7 +295,7 @@ img {
 
 .chip-blue {
   background: var(--royal-blue-soft);
-  color: var(--royal-blue);
+  color: var(--royal-blue-dark);
 }
 
 .chip-gold {
@@ -355,7 +355,7 @@ img {
   display: flex;
   flex-direction: column;
   gap: 4px;
-  box-shadow: 0 4px 14px rgba(14, 33, 84, 0.04);
+  box-shadow: 0 4px 14px rgba(28, 71, 150, 0.05);
 }
 
 .stat-label {
@@ -365,7 +365,7 @@ img {
 
 .stat-card strong {
   font-size: 1.45rem;
-  color: var(--royal-blue);
+  color: var(--royal-blue-dark);
 }
 
 .modal[hidden] {
@@ -384,7 +384,7 @@ img {
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(10, 20, 48, 0.6);
+  background: rgba(14, 33, 84, 0.6);
 }
 
 .modal-dialog {
@@ -487,8 +487,8 @@ img {
   font-size: 0.82rem;
   padding: 6px 12px;
   border-radius: 999px;
-  background: var(--royal-blue-soft);
-  color: var(--royal-blue);
+  background: var(--gold-soft);
+  color: var(--gold-deep);
   font-weight: 700;
 }
 
