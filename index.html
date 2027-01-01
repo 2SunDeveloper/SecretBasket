@@ -1,140 +1,149 @@
 <!doctype html>
 <html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ตะกร้าลับ | รวมพิกัดของคัดพิเศษ</title>
+    <meta
+      name="description"
+      content="รวมพิกัดสินค้าคัดพิเศษจากเพจตะกร้าลับ ค้นหาง่าย กรองหมวดหมู่ เรียงราคา และเปิดดูรายละเอียดสินค้าได้ทันที"
+    />
+    <meta property="og:title" content="ตะกร้าลับ | รวมพิกัดของคัดพิเศษ" />
+    <meta
+      property="og:description"
+      content="ช้อป · รีวิว · บอกต่อ ครบในที่เดียว บางรายการเป็นลิงก์นายหน้า Affiliate"
+    />
+    <meta property="og:image" content="./logo.jpg" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="./logo.jpg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./" class="brand" aria-label="ตะกร้าลับ หน้าแรก">
+          <img src="./logo.jpg" alt="โลโก้ตะกร้าลับ" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-name">ตะกร้าลับ</span>
+            <span class="brand-tagline">คัดของคุ้ม · รีวิวตรง · บอกต่อครบ</span>
+          </div>
+        </a>
 
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ตะกร้าลับ | แนะนำสินค้าออนไลน์</title>
-  <meta name="description" content="ช้อป · รีวิว · บอกต่อ รวมพิกัดสินค้าคัดพิเศษใช้งานจริง" />
-
-  <link rel="icon" type="image/jpeg" href="./logo.jpg" />
-
-  <meta property="og:title" content="ตะกร้าลับ | แนะนำสินค้าออนไลน์" />
-  <meta property="og:description" content="ช้อป · รีวิว · บอกต่อ รวมพิกัดสินค้าคัดพิเศษในที่เดียว" />
-  <meta property="og:type" content="website" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet" />
-
-  <link rel="stylesheet" href="style.css" />
-</head>
-
-<body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="brand">
-        <div class="brand-logo">
-          <img src="./logo.jpg" alt="โลโก้ตะกร้าลับ"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
-          <span class="logo-fallback" aria-hidden="true">🛒</span>
+        <div class="header-actions">
+          <button type="button" id="toggle-stats-btn" class="btn btn-ghost">
+            ซ่อน/แสดงสถิติ
+          </button>
+          <a href="#catalog" class="btn btn-primary">ดูสินค้าทั้งหมด</a>
         </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="hero-pill">SecretBasket Affiliate Showcase</span>
+          <h1>รวมพิกัดของใช้ดี ของเด็ดที่คัดมาให้แล้วในหน้าเดียว</h1>
+          <p>
+            เลือกดูตามหมวดหมู่ เปรียบเทียบราคาเริ่มต้น และกดเปิดดูรายละเอียดก่อนไปที่ร้านค้า
+            หมายเหตุ: บางรายการเป็นลิงก์นายหน้า (Affiliate) ช่วยสนับสนุนเพจโดยไม่เพิ่มราคาสินค้า
+          </p>
+        </div>
+        <div class="hero-card">
+          <img src="./logo.jpg" alt="ตะกร้าลับ" class="hero-logo" />
+          <p class="hero-note">อัปเดตสินค้าผ่าน <code>products.json</code> บน GitHub</p>
+        </div>
+      </section>
+
+      <section id="analytics-bar" class="analytics-bar" aria-label="สถิติการเข้าชม">
+        <div class="stat-card">
+          <span class="stat-label">เข้าชมวันนี้</span>
+          <strong id="views-day">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">เข้าชมเดือนนี้</span>
+          <strong id="views-month">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">เข้าชมปีนี้</span>
+          <strong id="views-year">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">กดสินค้ารวม</span>
+          <strong id="clicks-total">0</strong>
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog-section">
+        <div class="toolbar">
+          <div class="search-box">
+            <input
+              type="search"
+              id="search-input"
+              placeholder="ค้นหาชื่อสินค้า หมวดหมู่ หรือคำอธิบาย..."
+              aria-label="ค้นหาสินค้า"
+            />
+          </div>
+
+          <div class="sort-box">
+            <label for="sort-select" class="sr-only">เรียงลำดับ</label>
+            <select id="sort-select" aria-label="เรียงลำดับสินค้า">
+              <option value="default">เรียงตาม: แนะนำล่าสุด</option>
+              <option value="price-asc">ราคา: น้อย → มาก</option>
+              <option value="price-desc">ราคา: มาก → น้อย</option>
+              <option value="clicks-desc">ยอดกดสูงสุด</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="category-tabs" class="category-tabs" role="tablist" aria-label="หมวดหมู่สินค้า"></div>
+
+        <div id="result-meta" class="result-meta">กำลังโหลดรายการสินค้า...</div>
+
+        <div id="product-grid" class="product-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
         <div>
-          <h1>ตะกร้าลับ</h1>
-          <p class="subtitle">ช้อป · รีวิว · บอกต่อ</p>
+          <strong>ตะกร้าลับ</strong>
+          <p class="footer-note">
+            ข้อความเปิดเผย: เว็บไซต์นี้มีการเชื่อมโยงลิงก์นายหน้า (Affiliate) ราคาและโปรโมชันอาจเปลี่ยนแปลงตามร้านค้าต้นทาง
+          </p>
         </div>
+        <span id="stats-mode-badge" class="mode-badge">โหมดนับ: เครื่องนี้ (Local)</span>
       </div>
+    </footer>
 
-      <div class="search-wrap">
-        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="11" cy="11" r="8"></circle>
-          <path d="m21 21-4.3-4.3"></path>
-        </svg>
-        <input id="searchInput" type="search" placeholder="ค้นหาสินค้า เช่น กล่อง, อาหารสัตว์..."
-          aria-label="ค้นหาสินค้า" />
-      </div>
-    </div>
-
-    <nav id="categoryBar" class="container category-bar" aria-label="หมวดหมู่สินค้า"></nav>
-  </header>
-
-  <main class="container">
-    <section class="hero" aria-label="ไฮไลต์">
-      <div class="hero-content">
-        <span class="hero-pill">ONLINE PRODUCT RECOMMENDS</span>
-        <h2>รวมพิกัดของดีคัดมาให้แล้ว กดดูง่ายในที่เดียว</h2>
-        <p>ช้อป · รีวิว · บอกต่อ จากเพจตะกร้าลับ คัดเฉพาะตัวน่าใช้ แยกหมวดหมู่ชัดเจน</p>
-        <div class="hero-actions">
-          <button id="jumpGridBtn" class="btn btn-gold" type="button">เลือกดูสินค้า</button>
-          <button id="copyPageLinkBtn" class="btn btn-glass" type="button">แชร์หน้ารวมพิกัด</button>
+    <!-- Quick View Modal -->
+    <div id="quick-modal" class="modal" hidden aria-modal="true" role="dialog" aria-labelledby="modal-title">
+      <div class="modal-backdrop" data-close-modal="true"></div>
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="ปิดหน้าต่าง">✕</button>
+        <div class="modal-media">
+          <img id="modal-image" src="./logo.jpg" alt="" />
         </div>
-      </div>
-      <div class="hero-stats">
-        <div class="stat-box">
-          <strong id="statCount">0</strong>
-          <span>รายการคัดพิเศษ</span>
-        </div>
-        <div class="stat-box">
-          <strong id="statCats">0</strong>
-          <span>หมวดหมู่หลัก</span>
-        </div>
-        <div class="stat-box">
-          <strong>24/7</strong>
-          <span>อัปเดตลิงก์ตรง</span>
-        </div>
-      </div>
-    </section>
-
-    <div class="disclosure">
-      <span class="disclosure-dot" aria-hidden="true"></span>
-      <span>บางรายการเป็นลิงก์นายหน้า (Affiliate) ที่ช่วยสนับสนุนเพจโดยไม่เพิ่มราคาสินค้า</span>
-    </div>
-
-    <div class="toolbar">
-      <div id="statusText" class="status-text">กำลังโหลดรายการสินค้า...</div>
-      <div class="sort-wrap">
-        <label for="sortSelect" class="sr-only">เรียงลำดับ</label>
-        <select id="sortSelect" class="sort-select">
-          <option value="default">เรียงตาม: แนะนำ</option>
-          <option value="price-asc">ราคา: น้อย → มาก</option>
-          <option value="price-desc">ราคา: มาก → น้อย</option>
-        </select>
-      </div>
-    </div>
-
-    <section id="productGrid" class="grid" aria-live="polite"></section>
-  </main>
-
-  <div id="modalBackdrop" class="modal-backdrop" hidden>
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button id="modalCloseBtn" class="modal-close" type="button" aria-label="ปิดหน้าต่าง">✕</button>
-      <img id="modalImg" class="modal-img" src="" alt="" />
-      <div class="modal-body">
-        <div class="meta">
-          <span id="modalCat" class="cat-tag"></span>
-          <span id="modalBadge" class="badge"></span>
-        </div>
-        <h2 id="modalTitle" class="modal-title"></h2>
-        <p id="modalSummary" class="modal-summary"></p>
-        <div class="modal-footer">
-          <div class="modal-price-wrap">
-            <span class="muted-label">ราคาประมาณ</span>
-            <strong id="modalPrice" class="price"></strong>
+        <div class="modal-body">
+          <div class="modal-badges">
+            <span id="modal-category" class="chip chip-blue"></span>
+            <span id="modal-badge" class="chip chip-gold"></span>
           </div>
+          <h2 id="modal-title"></h2>
+          <p id="modal-price" class="modal-price"></p>
+          <p id="modal-summary" class="modal-summary"></p>
+          <p id="modal-clicks" class="product-clicks">กดดูแล้ว 0 ครั้ง</p>
           <div class="modal-actions">
-            <button id="modalCopyBtn" class="btn btn-ghost" type="button">คัดลอกลิงก์</button>
-            <a id="modalGoBtn" class="btn btn-primary" href="#" target="_blank"
-              rel="noopener noreferrer sponsored">ไปที่ร้านค้า</a>
+            <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer sponsored" class="btn btn-primary">
+              ไปที่ร้านค้า
+            </a>
+            <button type="button" id="modal-copy-btn" class="btn btn-outline">คัดลอกลิงก์</button>
           </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <button id="backToTopBtn" class="back-to-top" type="button" aria-label="กลับขึ้นด้านบน">↑</button>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>© 2027 ตะกร้าลับ · ช้อป · รีวิว · บอกต่อ</span>
-      <span>Built on Cloudflare Static Assets</span>
-    </div>
-  </footer>
-
-  <script src="app.js"></script>
-</body>
-
+    <script src="./app.js" defer></script>
+  </body>
 </html>
