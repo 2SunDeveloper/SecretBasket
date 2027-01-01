@@ -47,9 +47,7 @@ function loadLocalStats() {
 function saveLocalStats(stats) {
   try {
     localStorage.setItem('sb_stats_v1', JSON.stringify(stats));
-  } catch {
-    // ignore storage quota errors
-  }
+  } catch {}
 }
 
 function showToast(message) {
@@ -87,7 +85,7 @@ function renderStatsUI() {
 
   const modeBadge = document.getElementById('stats-mode-badge');
   if (modeBadge) {
-    modeBadge.textContent = s.remote ? 'โหมดนับ: เซิร์ฟเวอร์กลาง (API)' : 'โหมดนับ: เครื่องนี้ (Local)';
+    modeBadge.textContent = s.remote ? 'API' : 'Local';
   }
 
   document.querySelectorAll('[data-product-clicks]').forEach((el) => {
@@ -144,9 +142,7 @@ async function trackEvent(payload) {
     if (res.ok) {
       await fetchRemoteStats();
     }
-  } catch {
-    // ยังไม่มี Worker API ให้ใช้ค่า local ชั่วคราว
-  }
+  } catch {}
 }
 
 function getFilteredProducts() {
@@ -199,7 +195,7 @@ function renderProducts() {
   meta.textContent = `แสดง ${list.length.toLocaleString('th-TH')} รายการ จากทั้งหมด ${state.products.length.toLocaleString('th-TH')} รายการ`;
 
   if (!list.length) {
-    grid.innerHTML = '<p>ไม่พบสินค้าที่ตรงกับเงื่อนไข ลองเปลี่ยนคำค้นหาหรือหมวดหมู่ครับ</p>';
+    grid.innerHTML = '<p>ไม่พบสินค้าที่ตรงกับเงื่อนไข</p>';
     return;
   }
 
@@ -308,10 +304,6 @@ function bindEvents() {
     renderProducts();
   });
 
-  document.getElementById('toggle-stats-btn').addEventListener('click', () => {
-    document.getElementById('analytics-bar').classList.toggle('is-hidden');
-  });
-
   document.getElementById('modal-close-btn').addEventListener('click', closeQuickModal);
   document.querySelector('[data-close-modal="true"]').addEventListener('click', closeQuickModal);
 
@@ -321,7 +313,7 @@ function bindEvents() {
       await navigator.clipboard.writeText(state.activeModalProduct.url);
       showToast('คัดลอกลิงก์สินค้าแล้ว');
     } catch {
-      showToast('คัดลอกไม่สำเร็จ ลองกดเปิดร้านค้าแทนครับ');
+      showToast('คัดลอกไม่สำเร็จ');
     }
   });
 
