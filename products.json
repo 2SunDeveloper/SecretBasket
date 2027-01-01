@@ -1,42 +1,52 @@
 [
   {
-    "id": "pet-food-01",
-    "name": "อาหารเม็ดแมว สูตรบำรุงขนและทางเดินปัสสาวะ",
-    "category": "สัตว์เลี้ยง",
-    "price": 329,
-    "badge": "ขายดี",
-    "image": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=800&q=80",
-    "url": "https://s.shopee.co.th/REPLACE_WITH_YOUR_AFFILIATE_LINK_1",
-    "summary": "เม็ดพอดีเคี้ยว กลิ่นหอม กินง่าย เหมาะสำหรับแมวโตที่เลี้ยงในบ้าน"
-  },
-  {
-    "id": "pet-wet-02",
-    "name": "อาหารเปียกแมว ซองรวมรส เพิ่มน้ำให้ร่างกาย",
-    "category": "สัตว์เลี้ยง",
-    "price": 189,
-    "badge": "คุ้มมาก",
-    "image": "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80",
-    "url": "https://s.shopee.co.th/REPLACE_WITH_YOUR_AFFILIATE_LINK_2",
-    "summary": "เนื้อนุ่มฉ่ำน้ำ ใช้คลุกอาหารเม็ดหรือให้เป็นมื้อเสริมได้สะดวก"
-  },
-  {
-    "id": "garden-seed-03",
-    "name": "ชุดเมล็ดพันธุ์ผักสวนครัว & ดอกไม้ ปลูกง่าย",
-    "category": "บ้านและสวน",
+    "id": "cleamix-stain-remover",
+    "name": "Cleamix ผงขจัดคราบ เสื้อผ้าฝังแน่น คราบเหลือง คราบเหงื่อ",
+    "category": "ทำความสะอาด",
     "price": 99,
-    "badge": "แนะนำ",
-    "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80",
-    "url": "https://s.shopee.co.th/REPLACE_WITH_YOUR_AFFILIATE_LINK_3",
-    "summary": "เหมาะสำหรับมือใหม่ ปลูกในกระถางระเบียงหรือแปลงเล็กๆ ข้างบ้านได้"
+    "badge": "ช่วง ฿99-฿448",
+    "image": "./logo.jpg",
+    "url": "https://s.shopee.co.th/9ph6udySc6",
+    "summary": "ผงขจัดคราบเสื้อผ้าฝังแน่น คราบเหลือง คราบเหงื่อ ใช้ได้ทั้งผ้าขาวและผ้าสี (FDA)"
   },
   {
-    "id": "home-org-04",
-    "name": "กล่องจัดระเบียบของใช้ในบ้าน พับเก็บได้",
-    "category": "ของใช้ในบ้าน",
-    "price": 159,
-    "badge": "ยอดนิยม",
-    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80",
-    "url": "https://s.shopee.co.th/REPLACE_WITH_YOUR_AFFILIATE_LINK_4",
-    "summary": "ช่วยเก็บสายชาร์จ อุปกรณ์เสริม หรือของจุกจิกให้เป็นสัดส่วน"
+    "id": "seaways-bathroom-foam",
+    "name": "Seaways น้ำยาขจัดคราบห้องน้ำ สีชมพู โฟม 480 กรัม",
+    "category": "ทำความสะอาด",
+    "price": 63,
+    "badge": "ช่วง ฿63-฿199",
+    "image": "./logo.jpg",
+    "url": "https://s.shopee.co.th/70MvXOkTtB",
+    "summary": "โฟมทำความสะอาดขจัดคราบตะกรัน คราบเหลือง คราบฝังแน่น และกลิ่นไม่พึงประสงค์"
+  },
+  {
+    "id": "logeskl-toilet-cleaner",
+    "name": "Logeskl น้ำยาทำความสะอาดโถสุขภัณฑ์ กลิ่นเลมอน 500ml",
+    "category": "ทำความสะอาด",
+    "price": 66,
+    "badge": "ช่วง ฿66-฿258",
+    "image": "./logo.jpg",
+    "url": "https://s.shopee.co.th/2BHfmn3qpj",
+    "summary": "น้ำยาล้างโถชักโครกสูตรขจัดคราบฝั่งลึกและกลิ่นไม่พึงประสงค์"
+  },
+  {
+    "id": "nonstick-flat-pan-beige",
+    "name": "กระทะก้นแบน ไม่ติดก้น สีเบจ ใช้ได้กับเตาแก๊ส",
+    "category": "ห้องครัว",
+    "price": 137,
+    "badge": "คุ้มมาก",
+    "image": "./logo.jpg",
+    "url": "https://s.shopee.co.th/2VuWB6fT3Z",
+    "summary": "กระทะทอดอาหารสำหรับครัวเรือน ก้นแบน ใช้งานสะดวก"
+  },
+  {
+    "id": "toshiba-water-heater-dsk38s5kw",
+    "name": "TOSHIBA เครื่องทำน้ำอุ่น รุ่น DSK38S5KW",
+    "category": "เครื่องใช้ไฟฟ้า",
+    "price": 1890,
+    "badge": "แนะนำ",
+    "image": "./logo.jpg",
+    "url": "https://s.shopee.co.th/qmICIxhjc",
+    "summary": "เครื่องทำน้ำอุ่น TOSHIBA รุ่น DSK38S5KW สำหรับติดตั้งใช้งานในบ้าน"
   }
 ]
