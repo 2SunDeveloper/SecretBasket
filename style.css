@@ -99,6 +99,11 @@ img {
   color: var(--royal-blue);
 }
 
+.brand-sub {
+  color: var(--orange);
+  font-weight: 700;
+}
+
 .brand-tagline {
   font-size: 0.85rem;
   color: var(--muted);
@@ -151,10 +156,6 @@ img {
 }
 
 .hero {
-  display: grid;
-  grid-template-columns: 1.5fr 0.7fr;
-  gap: 20px;
-  align-items: center;
   margin-top: 24px;
   padding: 28px;
   border-radius: 24px;
@@ -183,21 +184,6 @@ img {
 .hero p {
   margin: 0;
   color: var(--muted);
-}
-
-.hero-card {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: 18px;
-  text-align: center;
-}
-
-.hero-logo {
-  width: 128px;
-  height: 128px;
-  margin: 0 auto;
-  object-fit: contain;
 }
 
 .catalog-section {
@@ -527,10 +513,6 @@ img {
 }
 
 @media (max-width: 900px) {
-  .hero {
-    grid-template-columns: 1fr;
-  }
-
   .product-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
