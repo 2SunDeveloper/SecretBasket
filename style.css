@@ -40,14 +40,6 @@ img {
   max-width: 100%;
 }
 
-code {
-  background: var(--royal-blue-soft);
-  color: var(--royal-blue);
-  padding: 2px 6px;
-  border-radius: 6px;
-  font-size: 0.9em;
-}
-
 .sr-only {
   position: absolute;
   width: 1px;
@@ -62,7 +54,6 @@ code {
   margin: 0 auto;
 }
 
-/* Header */
 .site-header {
   position: sticky;
   top: 0;
@@ -119,7 +110,6 @@ code {
   gap: 10px;
 }
 
-/* Buttons */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -160,13 +150,6 @@ code {
   background: var(--royal-blue-soft);
 }
 
-.btn-ghost {
-  background: var(--gold-soft);
-  color: #8a5a00;
-  border-color: rgba(245, 158, 11, 0.35);
-}
-
-/* Hero */
 .hero {
   display: grid;
   grid-template-columns: 1.5fr 0.7fr;
@@ -213,50 +196,14 @@ code {
 .hero-logo {
   width: 128px;
   height: 128px;
-  margin: 0 auto 10px;
+  margin: 0 auto;
   object-fit: contain;
 }
 
-.hero-note {
-  margin: 0;
-  font-size: 0.85rem;
-  color: var(--muted);
+.catalog-section {
+  margin-top: 24px;
 }
 
-/* Analytics Bar */
-.analytics-bar {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
-  margin: 18px 0 24px;
-}
-
-.analytics-bar.is-hidden {
-  display: none;
-}
-
-.stat-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 14px 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  box-shadow: 0 4px 14px rgba(14, 33, 84, 0.04);
-}
-
-.stat-label {
-  font-size: 0.82rem;
-  color: var(--muted);
-}
-
-.stat-card strong {
-  font-size: 1.45rem;
-  color: var(--royal-blue);
-}
-
-/* Toolbar & Tabs */
 .toolbar {
   display: flex;
   flex-wrap: wrap;
@@ -309,7 +256,6 @@ code {
   margin-bottom: 14px;
 }
 
-/* Product Grid */
 .product-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -407,7 +353,34 @@ code {
   margin-top: 6px;
 }
 
-/* Modal */
+.analytics-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 32px 0 8px;
+}
+
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: 0 4px 14px rgba(14, 33, 84, 0.04);
+}
+
+.stat-label {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.stat-card strong {
+  font-size: 1.45rem;
+  color: var(--royal-blue);
+}
+
 .modal[hidden] {
   display: none;
 }
@@ -502,9 +475,8 @@ code {
   margin-top: auto;
 }
 
-/* Footer & Toast */
 .site-footer {
-  margin-top: 44px;
+  margin-top: 32px;
   border-top: 1px solid var(--border);
   background: #fff;
   padding: 22px 0;
@@ -580,9 +552,5 @@ code {
 
   .product-grid {
     grid-template-columns: 1fr;
-  }
-
-  .header-actions .btn-primary {
-    display: none;
   }
 }
