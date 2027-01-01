@@ -30,9 +30,6 @@
         </a>
 
         <div class="header-actions">
-          <button type="button" id="toggle-stats-btn" class="btn btn-ghost">
-            ซ่อน/แสดงสถิติ
-          </button>
           <a href="#catalog" class="btn btn-primary">ดูสินค้าทั้งหมด</a>
         </div>
       </div>
@@ -41,35 +38,15 @@
     <main class="container">
       <section class="hero">
         <div class="hero-copy">
-          <span class="hero-pill">SecretBasket Affiliate Showcase</span>
+          <span class="hero-pill">SecretBasket</span>
           <h1>รวมพิกัดของใช้ดี ของเด็ดที่คัดมาให้แล้วในหน้าเดียว</h1>
           <p>
             เลือกดูตามหมวดหมู่ เปรียบเทียบราคาเริ่มต้น และกดเปิดดูรายละเอียดก่อนไปที่ร้านค้า
-            หมายเหตุ: บางรายการเป็นลิงก์นายหน้า (Affiliate) ช่วยสนับสนุนเพจโดยไม่เพิ่มราคาสินค้า
+            บางรายการเป็นลิงก์นายหน้า (Affiliate)
           </p>
         </div>
         <div class="hero-card">
           <img src="./logo.jpg" alt="ตะกร้าลับ" class="hero-logo" />
-          <p class="hero-note">อัปเดตสินค้าผ่าน <code>products.json</code> บน GitHub</p>
-        </div>
-      </section>
-
-      <section id="analytics-bar" class="analytics-bar" aria-label="สถิติการเข้าชม">
-        <div class="stat-card">
-          <span class="stat-label">เข้าชมวันนี้</span>
-          <strong id="views-day">0</strong>
-        </div>
-        <div class="stat-card">
-          <span class="stat-label">เข้าชมเดือนนี้</span>
-          <strong id="views-month">0</strong>
-        </div>
-        <div class="stat-card">
-          <span class="stat-label">เข้าชมปีนี้</span>
-          <strong id="views-year">0</strong>
-        </div>
-        <div class="stat-card">
-          <span class="stat-label">กดสินค้ารวม</span>
-          <strong id="clicks-total">0</strong>
         </div>
       </section>
 
@@ -101,6 +78,25 @@
 
         <div id="product-grid" class="product-grid" aria-live="polite"></div>
       </section>
+
+      <section id="analytics-bar" class="analytics-bar" aria-label="สถิติการเข้าชม">
+        <div class="stat-card">
+          <span class="stat-label">เข้าชมวันนี้</span>
+          <strong id="views-day">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">เข้าชมเดือนนี้</span>
+          <strong id="views-month">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">เข้าชมปีนี้</span>
+          <strong id="views-year">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">กดสินค้ารวม</span>
+          <strong id="clicks-total">0</strong>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
@@ -108,14 +104,13 @@
         <div>
           <strong>ตะกร้าลับ</strong>
           <p class="footer-note">
-            ข้อความเปิดเผย: เว็บไซต์นี้มีการเชื่อมโยงลิงก์นายหน้า (Affiliate) ราคาและโปรโมชันอาจเปลี่ยนแปลงตามร้านค้าต้นทาง
+            บางรายการเป็นลิงก์นายหน้า (Affiliate) ราคาและโปรโมชันอาจเปลี่ยนแปลงตามร้านค้าต้นทาง
           </p>
         </div>
-        <span id="stats-mode-badge" class="mode-badge">โหมดนับ: เครื่องนี้ (Local)</span>
+        <span id="stats-mode-badge" class="mode-badge">Local</span>
       </div>
     </footer>
 
-    <!-- Quick View Modal -->
     <div id="quick-modal" class="modal" hidden aria-modal="true" role="dialog" aria-labelledby="modal-title">
       <div class="modal-backdrop" data-close-modal="true"></div>
       <div class="modal-dialog">
