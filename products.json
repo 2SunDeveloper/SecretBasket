@@ -1,52 +1,42 @@
 [
   {
-    "id": "home-01",
-    "name": "กล่องจัดระเบียบใต้เตียง มีฝาปิดกันฝุ่น",
-    "category": "ของใช้ในบ้าน",
-    "price": 129,
-    "badge": "ขายดี",
-    "summary": "ช่วยเก็บผ้านวมหรือเสื้อผ้าตามฤดูกาลให้เป็นระเบียบ ไม่เสียพื้นที่",
-    "image": "https://placehold.co/600x400/f1f5f9/0f172a?text=Home+Storage",
-    "url": "https://example.com/aff/home-01"
-  },
-  {
-    "id": "pet-01",
-    "name": "ชามอาหารสัตว์เลี้ยงยกสูง ป้องกันการสำลัก",
+    "id": "pet-food-01",
+    "name": "อาหารเม็ดแมว สูตรบำรุงขนและทางเดินปัสสาวะ",
     "category": "สัตว์เลี้ยง",
-    "price": 159,
-    "badge": "แนะนำ",
-    "summary": "ลดแรงกดที่คอและข้อต่อเวลากิน ถอดล้างทำความสะอาดง่าย",
-    "image": "https://placehold.co/600x400/fef3c7/78350f?text=Pet+Bowl",
-    "url": "https://example.com/aff/pet-01"
+    "price": 329,
+    "badge": "ขายดี",
+    "image": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=800&q=80",
+    "url": "https://s.shopee.co.th/REPLACE_WITH_YOUR_AFFILIATE_LINK_1",
+    "summary": "เม็ดพอดีเคี้ยว กลิ่นหอม กินง่าย เหมาะสำหรับแมวโตที่เลี้ยงในบ้าน"
   },
   {
-    "id": "garden-01",
-    "name": "ชุดเมล็ดพันธุ์ผักสวนครัว คัดพิเศษ 10 ซอง",
-    "category": "ทำสวนและต้นไม้",
-    "price": 89,
-    "badge": "คุ้มค่า",
-    "summary": "เหมาะสำหรับปลูกกระถางระเบียงหรือแปลงเล็กๆ ข้างบ้าน",
-    "image": "https://placehold.co/600x400/dcfce7/14532d?text=Garden+Seeds",
-    "url": "https://example.com/aff/garden-01"
+    "id": "pet-wet-02",
+    "name": "อาหารเปียกแมว ซองรวมรส เพิ่มน้ำให้ร่างกาย",
+    "category": "สัตว์เลี้ยง",
+    "price": 189,
+    "badge": "คุ้มมาก",
+    "image": "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80",
+    "url": "https://s.shopee.co.th/REPLACE_WITH_YOUR_AFFILIATE_LINK_2",
+    "summary": "เนื้อนุ่มฉ่ำน้ำ ใช้คลุกอาหารเม็ดหรือให้เป็นมื้อเสริมได้สะดวก"
   },
   {
-    "id": "health-01",
-    "name": "เครื่องวัดความชื้นและอุณหภูมิในห้องแบบดิจิทัล",
-    "category": "สุขภาพและของใช้ส่วนตัว",
-    "price": 115,
-    "badge": "ยอดนิยม",
-    "summary": "เช็กสภาพอากาศในบ้านหรือห้องนอนได้ทันที ตัวเลขอ่านง่าย",
-    "image": "https://placehold.co/600x400/e0f2fe/0c4a6e?text=Room+Sensor",
-    "url": "https://example.com/aff/health-01"
-  },
-  {
-    "id": "tech-01",
-    "name": "สายชาร์จถัก Fast Charge ความยาว 1.5 เมตร",
-    "category": "ไอทีและอุปกรณ์เสริม",
+    "id": "garden-seed-03",
+    "name": "ชุดเมล็ดพันธุ์ผักสวนครัว & ดอกไม้ ปลูกง่าย",
+    "category": "บ้านและสวน",
     "price": 99,
-    "badge": "ต้องมี",
-    "summary": "หัวเสริมความแข็งแรง ไม่หักงอง่าย ใช้งานได้ทั้งที่บ้านและในรถ",
-    "image": "https://placehold.co/600x400/ede9fe/3b0764?text=Fast+Cable",
-    "url": "https://example.com/aff/tech-01"
+    "badge": "แนะนำ",
+    "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80",
+    "url": "https://s.shopee.co.th/REPLACE_WITH_YOUR_AFFILIATE_LINK_3",
+    "summary": "เหมาะสำหรับมือใหม่ ปลูกในกระถางระเบียงหรือแปลงเล็กๆ ข้างบ้านได้"
+  },
+  {
+    "id": "home-org-04",
+    "name": "กล่องจัดระเบียบของใช้ในบ้าน พับเก็บได้",
+    "category": "ของใช้ในบ้าน",
+    "price": 159,
+    "badge": "ยอดนิยม",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80",
+    "url": "https://s.shopee.co.th/REPLACE_WITH_YOUR_AFFILIATE_LINK_4",
+    "summary": "ช่วยเก็บสายชาร์จ อุปกรณ์เสริม หรือของจุกจิกให้เป็นสัดส่วน"
   }
 ]
