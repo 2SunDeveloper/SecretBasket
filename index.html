@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ตะกร้าลับ | แนะนำสินค้าออนไลน์</title>
+  <meta name="description" content="ช้อป · รีวิว · บอกต่อ รวมพิกัดสินค้าคัดพิเศษใช้งานจริง" />
+
+  <link rel="icon" type="image/jpeg" href="./logo.jpg" />
+
+  <meta property="og:title" content="ตะกร้าลับ | แนะนำสินค้าออนไลน์" />
+  <meta property="og:description" content="ช้อป · รีวิว · บอกต่อ รวมพิกัดสินค้าคัดพิเศษในที่เดียว" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-logo">
+          <img src="./logo.jpg" alt="โลโก้ตะกร้าลับ"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+          <span class="logo-fallback" aria-hidden="true">🛒</span>
+        </div>
+        <div>
+          <h1>ตะกร้าลับ</h1>
+          <p class="subtitle">ช้อป · รีวิว · บอกต่อ</p>
+        </div>
+      </div>
+
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input id="searchInput" type="search" placeholder="ค้นหาสินค้า เช่น กล่อง, อาหารสัตว์..."
+          aria-label="ค้นหาสินค้า" />
+      </div>
+    </div>
+
+    <nav id="categoryBar" class="container category-bar" aria-label="หมวดหมู่สินค้า"></nav>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-label="ไฮไลต์">
+      <div class="hero-content">
+        <span class="hero-pill">ONLINE PRODUCT RECOMMENDS</span>
+        <h2>รวมพิกัดของดีคัดมาให้แล้ว กดดูง่ายในที่เดียว</h2>
+        <p>ช้อป · รีวิว · บอกต่อ จากเพจตะกร้าลับ คัดเฉพาะตัวน่าใช้ แยกหมวดหมู่ชัดเจน</p>
+        <div class="hero-actions">
+          <button id="jumpGridBtn" class="btn btn-gold" type="button">เลือกดูสินค้า</button>
+          <button id="copyPageLinkBtn" class="btn btn-glass" type="button">แชร์หน้ารวมพิกัด</button>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-box">
+          <strong id="statCount">0</strong>
+          <span>รายการคัดพิเศษ</span>
+        </div>
+        <div class="stat-box">
+          <strong id="statCats">0</strong>
+          <span>หมวดหมู่หลัก</span>
+        </div>
+        <div class="stat-box">
+          <strong>24/7</strong>
+          <span>อัปเดตลิงก์ตรง</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="disclosure">
+      <span class="disclosure-dot" aria-hidden="true"></span>
+      <span>บางรายการเป็นลิงก์นายหน้า (Affiliate) ที่ช่วยสนับสนุนเพจโดยไม่เพิ่มราคาสินค้า</span>
+    </div>
+
+    <div class="toolbar">
+      <div id="statusText" class="status-text">กำลังโหลดรายการสินค้า...</div>
+      <div class="sort-wrap">
+        <label for="sortSelect" class="sr-only">เรียงลำดับ</label>
+        <select id="sortSelect" class="sort-select">
+          <option value="default">เรียงตาม: แนะนำ</option>
+          <option value="price-asc">ราคา: น้อย → มาก</option>
+          <option value="price-desc">ราคา: มาก → น้อย</option>
+        </select>
+      </div>
+    </div>
+
+    <section id="productGrid" class="grid" aria-live="polite"></section>
+  </main>
+
+  <div id="modalBackdrop" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="modalCloseBtn" class="modal-close" type="button" aria-label="ปิดหน้าต่าง">✕</button>
+      <img id="modalImg" class="modal-img" src="" alt="" />
+      <div class="modal-body">
+        <div class="meta">
+          <span id="modalCat" class="cat-tag"></span>
+          <span id="modalBadge" class="badge"></span>
+        </div>
+        <h2 id="modalTitle" class="modal-title"></h2>
+        <p id="modalSummary" class="modal-summary"></p>
+        <div class="modal-footer">
+          <div class="modal-price-wrap">
+            <span class="muted-label">ราคาประมาณ</span>
+            <strong id="modalPrice" class="price"></strong>
+          </div>
+          <div class="modal-actions">
+            <button id="modalCopyBtn" class="btn btn-ghost" type="button">คัดลอกลิงก์</button>
+            <a id="modalGoBtn" class="btn btn-primary" href="#" target="_blank"
+              rel="noopener noreferrer sponsored">ไปที่ร้านค้า</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <button id="backToTopBtn" class="back-to-top" type="button" aria-label="กลับขึ้นด้านบน">↑</button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2027 ตะกร้าลับ · ช้อป · รีวิว · บอกต่อ</span>
+      <span>Built on Cloudflare Static Assets</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
